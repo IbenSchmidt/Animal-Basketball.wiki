@@ -1,1 +1,1 @@
-a
+Iterationen lykkes næsten, vi nåede ikke at lave håndens mekanik helt færdigt, så det bliver ført videre til iteration 2. Ellers blev alt andet laves som planlagt i forhold til det visuelle. 
