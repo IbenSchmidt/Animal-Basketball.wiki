@@ -1,1 +1,1 @@
-a
+Iteration 3 blev fuldført som planlagt i forhold til tiden, funktionalitet og design. 
