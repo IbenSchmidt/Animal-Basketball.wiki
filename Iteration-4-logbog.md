@@ -1,1 +1,1 @@
-Iteration 4 lykkes at fuldføre som planlagt i forhold til tiden og design. 
+Iteration 4 lykkes at fuldføre, dog tog dette en del længere tid end estimeret.
