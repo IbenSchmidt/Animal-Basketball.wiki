@@ -1,1 +1,1 @@
-Alle vores tasks lykkedes og vi færdiggjorde dermed Iteration 2 som planlagt. 
+Alle vores tasks lykkedes og vi færdiggjorde dermed Iteration 2 som planlagt.
